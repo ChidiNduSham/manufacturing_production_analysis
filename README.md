@@ -28,28 +28,6 @@ The data covers **38 batches, 4 operators, 6 products and 12 downtime factors**,
 
 **How to read the statistical results.** None of the 12 hypothesis tests reached significance, and all Holm-adjusted p-values are 1.00. With only 38 batches, a one-way test across four operators reaches 80% power only for a very large effect (Cohen's *f* of about 0.57). A non-significant result is therefore **absence of evidence, not evidence of equal performance**, and nothing in this project should be used to rank or judge individual operators. "Operator-related" is a classification of downtime factors supplied in the data, not a finding of individual fault.
 
----
-
-## Repository contents
-
-```
-.
-├── README.md
-├── Week8_DS_Manufacturing_Statistical_Analysis.ipynb   # Complete analysis (Tasks 1-6), executed with outputs
-├── Manufacturing_Line_Productivity.xlsx                # Source workbook (four tables)
-├── data_dictionary_mlp.csv                             # Data dictionary
-├── cleaned_data/
-│   ├── batch_level_clean.csv                           # One row per batch with all derived variables
-│   ├── downtime_long_recorded.csv                      # One row per batch and downtime factor with recorded minutes (61 records)
-│   ├── downtime_long_full_grid.csv                     # All 456 batch-by-factor combinations (blanks set to 0)
-│   ├── products_clean.csv
-│   ├── downtime_factors_clean.csv
-│   ├── cleaned_manufacturing_data.xlsx                 # All cleaned tables in one workbook
-│   └── hypothesis_test_results.csv                     # Every test, statistic, p-value, effect size and decision
-└── reports/
-    ├── Week8_Statistical_Report_Manufacturing_Productivity.docx   # Written statistical report
-    └── Week8_Findings_and_Recommendations.pptx                    # Presentation of findings
-```
 
 The notebook reads the workbook and data dictionary from its own folder. If you move them into a subfolder, update the file paths in the first data-loading cells.
 
@@ -103,7 +81,7 @@ source .venv/bin/activate          # Windows: .venv\Scripts\activate
 
 pip install pandas numpy scipy statsmodels plotly matplotlib seaborn openpyxl jupyterlab
 
-jupyter lab Week8_DS_Manufacturing_Statistical_Analysis.ipynb
+jupyter lab Shammah_Ndubuisi_Week8_DS_Manufacturing_Statistical_Analysis.ipynb
 ```
 
 Run all cells from the top (**Kernel → Restart Kernel and Run All Cells**). The notebook recreates the `cleaned_data/` folder. Plotly charts are interactive when the notebook is run in Jupyter.
