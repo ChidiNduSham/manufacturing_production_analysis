@@ -1,0 +1,13 @@
+Question,Test,Statistic,p_value,Effect_size,Note,p_holm,Decision (alpha=0.05)
+Q1 Excess time by operator,Kruskal-Wallis,"H = 1.34, df = 3",0.7188,epsilon-sq = 0.036,,1.0,Fail to reject H0
+Q2 Batch efficiency by operator,Kruskal-Wallis,"H = 1.85, df = 3",0.6044,epsilon-sq = 0.050,,1.0,Fail to reject H0
+Q3 Downtime per batch by operator,Kruskal-Wallis,"H = 1.34, df = 3",0.7188,epsilon-sq = 0.036,,1.0,Fail to reject H0
+Q4 Operator-related minutes per batch by operator,Kruskal-Wallis,"H = 0.46, df = 3",0.9285,epsilon-sq = 0.012,,1.0,Fail to reject H0
+Q1 cross-check: excess time by operator,One-way ANOVA,"F = 0.19, df = 3, 34",0.9009,eta-sq = 0.017,,1.0,Fail to reject H0
+Q5 Operator x operator-error category,"Chi-square, permutation p (10,000)",chi2 = 16.02,0.3136,Cramer V not reported (sparse table),Asymptotic chi-square invalid,,Fail to reject H0
+Q4a Downtime factor x operator (all records),"Chi-square, permutation p (10,000)",chi2 = 25.8,0.6085,-,Sparse table,,Fail to reject H0
+Q4b Downtime factor x product (all records),"Chi-square, permutation p (10,000)",chi2 = 42.9,0.5953,-,Sparse table; one batch for OR-600,,Fail to reject H0
+Q6 Excess time by product,Kruskal-Wallis,"H = 6.14, df = 5",0.2931,epsilon-sq = 0.166,,1.0,Fail to reject H0
+Q7 Batch efficiency by product,Kruskal-Wallis,"H = 3.50, df = 5",0.6228,epsilon-sq = 0.095,,1.0,Fail to reject H0
+"Q8 Batch efficiency, five 600 ml products",Kruskal-Wallis,"H = 3.59, df = 4",0.4639,epsilon-sq = 0.112,,1.0,Fail to reject H0
+"Q9 Batch efficiency, 600 ml vs 2 L",Mann-Whitney U,U = 77,0.8288,rank-biserial = 0.067,,1.0,Fail to reject H0
